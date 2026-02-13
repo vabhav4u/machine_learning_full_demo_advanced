@@ -1,0 +1,10 @@
+artifact_location: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/models/m-e5f1b13aca1a4c37b5529a0863184a30/artifacts
+creation_timestamp: 1770975604929
+experiment_id: '994621356353354639'
+last_updated_timestamp: 1770975615787
+model_id: m-e5f1b13aca1a4c37b5529a0863184a30
+model_type: null
+name: model
+source_run_id: 6a5b879f360f4e8a9d92dff699c1963d
+status: 2
+status_message: null

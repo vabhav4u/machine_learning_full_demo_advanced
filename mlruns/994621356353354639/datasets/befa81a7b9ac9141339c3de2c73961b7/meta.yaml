@@ -1,0 +1,13 @@
+digest: d367ee4f
+name: dataset
+profile: '{"num_rows": 1200, "num_elements": 9600}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "age", "required": true},
+  {"type": "double", "name": "tenure", "required": true}, {"type": "double", "name":
+  "monthly_spend", "required": true}, {"type": "double", "name": "support_calls",
+  "required": true}, {"type": "double", "name": "usage_score", "required": true},
+  {"type": "double", "name": "spend_per_tenure", "required": true}, {"type": "boolean",
+  "name": "contract_type_two_year", "required": true}, {"type": "boolean", "name":
+  "contract_type_yearly", "required": true}]}'
+source: '{"tags": {"mlflow.user": "Dell", "mlflow.source.name": "src/train.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "322812318ac7a3ca2f5505b5c0f565a0071282da"}}'
+source_type: code

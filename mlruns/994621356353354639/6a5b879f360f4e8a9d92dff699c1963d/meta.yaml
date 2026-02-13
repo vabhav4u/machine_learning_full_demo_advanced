@@ -1,0 +1,14 @@
+artifact_uri: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/6a5b879f360f4e8a9d92dff699c1963d/artifacts
+end_time: 1770975629430
+entry_point_name: ''
+experiment_id: '994621356353354639'
+lifecycle_stage: active
+run_id: 6a5b879f360f4e8a9d92dff699c1963d
+run_name: incongruous-worm-550
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770975603893
+status: 3
+tags: []
+user_id: Dell
