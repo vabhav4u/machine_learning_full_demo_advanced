@@ -1,0 +1,14 @@
+artifact_uri: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/fc8cdbd3602643e182b037f78e9a9510/artifacts
+end_time: 1770974910644
+entry_point_name: ''
+experiment_id: '994621356353354639'
+lifecycle_stage: active
+run_id: fc8cdbd3602643e182b037f78e9a9510
+run_name: learned-crab-114
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770974899968
+status: 3
+tags: []
+user_id: Dell

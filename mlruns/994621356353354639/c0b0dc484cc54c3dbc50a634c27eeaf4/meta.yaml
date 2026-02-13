@@ -1,0 +1,14 @@
+artifact_uri: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/c0b0dc484cc54c3dbc50a634c27eeaf4/artifacts
+end_time: 1770974043896
+entry_point_name: ''
+experiment_id: '994621356353354639'
+lifecycle_stage: active
+run_id: c0b0dc484cc54c3dbc50a634c27eeaf4
+run_name: receptive-croc-699
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770974031096
+status: 3
+tags: []
+user_id: Dell

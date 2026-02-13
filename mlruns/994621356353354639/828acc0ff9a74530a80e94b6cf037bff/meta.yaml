@@ -1,0 +1,14 @@
+artifact_uri: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/828acc0ff9a74530a80e94b6cf037bff/artifacts
+end_time: 1770975049104
+entry_point_name: ''
+experiment_id: '994621356353354639'
+lifecycle_stage: active
+run_id: 828acc0ff9a74530a80e94b6cf037bff
+run_name: abundant-lynx-666
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770975037145
+status: 3
+tags: []
+user_id: Dell
