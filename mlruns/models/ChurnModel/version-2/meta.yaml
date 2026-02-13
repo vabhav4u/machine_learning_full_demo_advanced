@@ -1,0 +1,15 @@
+creation_timestamp: 1770975891438
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1770975891438
+model_id: m-0b2de558e4604f7fbb488de5924c1225
+name: ChurnModel
+run_id: 7950c0e99f334e62ab7d916a18ceae3b
+run_link: null
+source: models:/m-0b2de558e4604f7fbb488de5924c1225
+status: READY
+status_message: null
+storage_location: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/models/m-0b2de558e4604f7fbb488de5924c1225/artifacts
+user_id: null
+version: 2

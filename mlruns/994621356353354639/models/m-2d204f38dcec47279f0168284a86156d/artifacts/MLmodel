@@ -1,0 +1,35 @@
+artifact_path: file:G:/Projects/git_base/machine_learning_full_demo_advanced/mlruns/994621356353354639/models/m-2d204f38dcec47279f0168284a86156d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.9.0
+model_id: m-2d204f38dcec47279f0168284a86156d
+model_size_bytes: 3401616
+model_uuid: m-2d204f38dcec47279f0168284a86156d
+prompts: null
+run_id: 6ef8908c7faf4cf2a20cc9e193a4a633
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "tenure", "required": true}, {"type": "double", "name": "monthly_spend",
+    "required": true}, {"type": "double", "name": "support_calls", "required": true},
+    {"type": "double", "name": "usage_score", "required": true}, {"type": "double",
+    "name": "spend_per_tenure", "required": true}, {"type": "boolean", "name": "contract_type_two_year",
+    "required": true}, {"type": "boolean", "name": "contract_type_yearly", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-02-13 09:43:33.440724'
